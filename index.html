@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Home – Buy, Rent & Invest in Hyderabad Properties | Real Estate</title>
+  <meta name="description" content="Discover premium residential & commercial properties in Hyderabad. Trusted by 2,000+ families. Buy, rent or invest with My Home.">
+  
+  <!-- SEO & Security Headers -->
+  <link rel="canonical" href="https://www.myhome.in/">
+  <meta http-equiv="X-Frame-Options" content="DENY">
+  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://fonts.gstatic.com https://cdnjs.cloudflare.com; img-src 'self' data: https:;">
+  
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "RealEstateAgent",
+    "name": "My Home Real Estate",
+    "url": "https://www.myhome.in",
+    "telephone": "+91-9393220207",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Banjara Hills",
+      "addressLocality": "Hyderabad",
+      "addressRegion": "Telangana",
+      "postalCode": "500034",
+      "addressCountry": "IN"
+    },
+    "openingHours": ["Mo-Sa 10:00-19:00"],
+    "description": "Premium real estate agency in Hyderabad offering luxury villas, apartments, and commercial spaces."
+  }
+  </script>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+
+  <style>
+    /* Inline Hero Styles for gradient */
+    .hero {
+      position: relative;
+      height: 100vh;
+      min-height: 800px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      background: linear-gradient(180deg, var(--sky-horizon) 0%, #FFFFFF 100%);
+      overflow: hidden;
+      padding-top: 72px;
+    }
+    
+    .hero-image-container {
+      position: absolute;
+      bottom: -15%;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 80%;
+      max-width: 1400px;
+      z-index: 1;
+    }
+    
+    .hero-image-container img {
+      width: 100%;
+      height: auto;
+      border-top-left-radius: 40px;
+      border-top-right-radius: 40px;
+      box-shadow: 0 -20px 60px rgba(0,0,0,0.1);
+      -webkit-mask-image: linear-gradient(to top, transparent 5%, black 40%);
+      mask-image: linear-gradient(to top, transparent 5%, black 40%);
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      max-width: 900px;
+      padding: 0 24px;
+      margin-bottom: 25vh;
+    }
+
+    .hero-subtitle {
+      font-size: 18px;
+      color: var(--midnight-ink);
+      margin-top: 24px;
+      font-weight: 500;
+    }
+
+    .search-panel {
+      position: relative;
+      background: #fff;
+      border-radius: 60px;
+      box-shadow: 0 8px 40px rgba(0,0,0,0.12);
+      max-width: 800px;
+      margin: 40px auto 0;
+      display: flex;
+      padding: 12px 16px;
+      align-items: center;
+    }
+
+    .search-tab {
+      background: none;
+      border: none;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--slate-grey);
+      padding: 8px 16px;
+      cursor: pointer;
+    }
+    .search-tab.active {
+      color: var(--hyd-gold);
+      border-bottom: 2px solid var(--hyd-gold);
+    }
+
+    .search-inputs {
+      display: flex;
+      flex: 1;
+      justify-content: space-between;
+      align-items: center;
+      border-left: 1px solid var(--mist-line);
+      padding-left: 16px;
+      margin-left: 16px;
+    }
+
+    .search-field {
+      display: flex;
+      flex-direction: column;
+      text-align: left;
+    }
+
+    .search-field label {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--slate-grey);
+    }
+    
+    .search-field select, .search-field input {
+      border: none;
+      font-family: var(--font-body);
+      font-size: 14px;
+      color: var(--midnight-ink);
+      font-weight: 500;
+      padding-top: 4px;
+      background: transparent;
+      outline: none;
+      cursor: pointer;
+    }
+
+    .btn-search-main {
+      background-color: var(--hyd-gold);
+      color: #fff;
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: none;
+      cursor: pointer;
+      margin-left: 16px;
+      font-size: 16px;
+      transition: all var(--transition-fast);
+    }
+
+    .btn-search-main:hover {
+      transform: scale(1.05);
+      box-shadow: 0 4px 12px rgba(201, 168, 76, 0.4);
+    }
+
+    /* Property Cards */
+    .property-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+      gap: 32px;
+      margin-top: 48px;
+    }
+
+    .prop-card {
+      background: #fff;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+      transition: all var(--transition-fast);
+      position: relative;
+    }
+
+    .prop-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 12px 32px rgba(0,0,0,0.1);
+    }
+
+    .prop-img {
+      width: 100%;
+      height: 240px;
+      object-fit: cover;
+    }
+
+    .prop-badge {
+      position: absolute;
+      top: 16px;
+      left: 16px;
+      background: var(--hyd-gold);
+      color: #fff;
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      padding: 4px 12px;
+      border-radius: 4px;
+      font-weight: 600;
+    }
+
+    .prop-details {
+      padding: 24px;
+    }
+
+    .prop-price {
+      font-family: var(--font-heading);
+      font-size: 28px;
+      color: var(--midnight-ink);
+      margin-bottom: 8px;
+    }
+
+    .prop-title {
+      font-size: 16px;
+      font-weight: 600;
+      color: var(--midnight-ink);
+      margin-bottom: 4px;
+    }
+
+    .prop-loc {
+      font-size: 13px;
+      color: var(--slate-grey);
+      margin-bottom: 16px;
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .prop-meta {
+      display: flex;
+      gap: 16px;
+      padding-top: 16px;
+      border-top: 1px solid var(--mist-line);
+      font-size: 13px;
+    }
+
+    /* About Section */
+    .about-split {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 64px;
+      align-items: center;
+    }
+    
+    .about-img img {
+      border-radius: 20px;
+    }
+
+    .stats-tray {
+      display: flex;
+      gap: 40px;
+      margin-top: 32px;
+    }
+
+    .stat-item h4 {
+      font-size: 36px;
+      color: var(--hyd-gold);
+    }
+
+    .stat-item p {
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    /* CTA Section */
+    .cta-banner {
+      background-color: var(--deep-charcoal);
+      color: #fff;
+      text-align: center;
+      padding: 80px 24px;
+      border-radius: 24px;
+      margin: 64px 0;
+    }
+
+    .cta-banner h2 {
+      color: #fff;
+      margin-bottom: 32px;
+    }
+
+    .cta-buttons {
+      display: flex;
+      justify-content: center;
+      gap: 16px;
+    }
+
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="container navbar-container">
+      <div class="logo">My Home</div>
+      
+      <ul class="nav-links">
+        <li><a href="index.html">Properties</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+
+      <div class="nav-cta">
+        <a href="tel:+919393220207" class="btn btn-primary btn-pill">Book a Visit</a>
+      </div>
+
+      <div class="hamburger-menu"><i class="fa-solid fa-bars"></i></div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero">
+    <div class="hero-content">
+      <h1 class="heading-hero fade-up stagger-1">Your Perfect Home<br>Awaits in Hyderabad.</h1>
+      <p class="hero-subtitle fade-up stagger-2">Explore curated residences, plots & commercial spaces across Hyderabad's finest locations.</p>
+      
+      <!-- Search Bar UI -->
+      <div class="search-panel fade-up stagger-3">
+        <div>
+          <button class="search-tab active">Buy</button>
+          <button class="search-tab">Rent</button>
+        </div>
+        
+        <div class="search-inputs">
+          <div class="search-field">
+            <label>Location</label>
+            <input type="text" placeholder="e.g. Gachibowli">
+          </div>
+          <div class="search-field">
+            <label>Type</label>
+            <select>
+              <option>Any Type</option>
+              <option>Villa</option>
+              <option>Apartment</option>
+            </select>
+          </div>
+          <button class="btn-search-main"><i class="fa-solid fa-magnifying-glass"></i></button>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-image-container fade-in hero-image-animate">
+      <img src="images/hero-1.png" alt="Luxury Villa Floating Architecture">
+    </div>
+  </header>
+
+  <main>
+    <!-- Featured Properties -->
+    <section class="section container">
+      <h2 class="heading-section">Featured Properties</h2>
+      <p class="text-lead">Discover our handpicked selection of luxury living spaces.</p>
+
+      <div class="property-grid">
+        <!-- Card 1 -->
+        <article class="prop-card fade-up">
+          <div class="prop-badge">New Launch</div>
+          <div class="prop-wishlist" onclick="toggleWishlist(this)"><i class="fa-regular fa-heart"></i></div>
+          <img src="images/hero-2.png" alt="Aerial Gated Community" class="prop-img">
+          <div class="prop-details">
+            <div class="prop-price">₹ 4.5 Cr</div>
+            <h3 class="prop-title">Skyline Heights Premium Villas</h3>
+            <div class="prop-loc"><i class="fa-solid fa-location-dot"></i> Jubilee Hills, Hyderabad</div>
+            <div class="prop-meta">
+              <span><i class="fa-solid fa-bed"></i> 4 BHK</span>
+              <span><i class="fa-solid fa-vector-square"></i> 3200 Sq.Ft</span>
+            </div>
+            <a href="property-details.html" class="btn btn-secondary" style="width: 100%; margin-top: 16px;">View Details</a>
+          </div>
+        </article>
+
+        <!-- Mock Card 2 -->
+         <article class="prop-card fade-up stagger-1">
+          <div class="prop-badge">Featured</div>
+          <div class="prop-wishlist" onclick="toggleWishlist(this)"><i class="fa-regular fa-heart"></i></div>
+          <img src="images/about-1.png" alt="Interior View" class="prop-img">
+          <div class="prop-details">
+            <div class="prop-price">₹ 2.1 Cr</div>
+            <h3 class="prop-title">Azure Luxury Apartments</h3>
+            <div class="prop-loc"><i class="fa-solid fa-location-dot"></i> Gachibowli, Hyderabad</div>
+            <div class="prop-meta">
+              <span><i class="fa-solid fa-bed"></i> 3 BHK</span>
+              <span><i class="fa-solid fa-vector-square"></i> 2100 Sq.Ft</span>
+            </div>
+            <a href="property-details.html" class="btn btn-secondary" style="width: 100%; margin-top: 16px;">View Details</a>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="prop-card fade-up stagger-2">
+          <div class="prop-badge">Ready To Move</div>
+          <div class="prop-wishlist" onclick="toggleWishlist(this)"><i class="fa-regular fa-heart"></i></div>
+          <img src="images/hero-1.png" alt="Exterior View" class="prop-img">
+          <div class="prop-details">
+            <div class="prop-price">₹ 3.2 Cr</div>
+            <h3 class="prop-title">Zenith Residency</h3>
+            <div class="prop-loc"><i class="fa-solid fa-location-dot"></i> Nanakramguda, Hyderabad</div>
+            <div class="prop-meta">
+              <span><i class="fa-solid fa-bed"></i> 3 BHK</span>
+              <span><i class="fa-solid fa-vector-square"></i> 2450 Sq.Ft</span>
+            </div>
+            <a href="property-details.html" class="btn btn-secondary" style="width: 100%; margin-top: 16px;">View Details</a>
+          </div>
+        </article>
+
+        <!-- Card 4 -->
+        <article class="prop-card fade-up">
+          <div class="prop-badge">Investment</div>
+          <div class="prop-wishlist" onclick="toggleWishlist(this)"><i class="fa-regular fa-heart"></i></div>
+          <img src="images/hero-2.png" alt="Commercial Plot" class="prop-img">
+          <div class="prop-details">
+            <div class="prop-price">₹ 8.5 Cr</div>
+            <h3 class="prop-title">Apex Commercial Towers</h3>
+            <div class="prop-loc"><i class="fa-solid fa-location-dot"></i> HITEC City, Hyderabad</div>
+            <div class="prop-meta">
+              <span><i class="fa-solid fa-building"></i> Office</span>
+              <span><i class="fa-solid fa-vector-square"></i> 5000 Sq.Ft</span>
+            </div>
+            <a href="property-details.html" class="btn btn-secondary" style="width: 100%; margin-top: 16px;">View Details</a>
+          </div>
+        </article>
+        
+        <!-- Card 5 -->
+        <article class="prop-card fade-up stagger-1">
+          <div class="prop-badge">Luxury</div>
+          <div class="prop-wishlist" onclick="toggleWishlist(this)"><i class="fa-regular fa-heart"></i></div>
+          <img src="images/about-1.png" alt="Villa exterior" class="prop-img">
+          <div class="prop-details">
+            <div class="prop-price">₹ 12.0 Cr</div>
+            <h3 class="prop-title">The Crown Estates</h3>
+            <div class="prop-loc"><i class="fa-solid fa-location-dot"></i> Banjara Hills, Hyderabad</div>
+            <div class="prop-meta">
+              <span><i class="fa-solid fa-bed"></i> 5 BHK Villa</span>
+              <span><i class="fa-solid fa-vector-square"></i> 6500 Sq.Ft</span>
+            </div>
+            <a href="property-details.html" class="btn btn-secondary" style="width: 100%; margin-top: 16px;">View Details</a>
+          </div>
+        </article>
+
+        <!-- Card 8 -->
+        <article class="prop-card fade-up">
+          <div class="prop-badge">Boutique</div>
+          <div class="prop-wishlist" onclick="toggleWishlist(this)"><i class="fa-regular fa-heart"></i></div>
+          <img src="images/about-1.png" alt="Penthouse View" class="prop-img">
+          <div class="prop-details">
+            <div class="prop-price">₹ 5.5 Cr</div>
+            <h3 class="prop-title">Sapphire Penthouses</h3>
+            <div class="prop-loc"><i class="fa-solid fa-location-dot"></i> Manikonda, Hyderabad</div>
+            <div class="prop-meta">
+              <span><i class="fa-solid fa-bed"></i> 4 BHK Penthouse</span>
+              <span><i class="fa-solid fa-vector-square"></i> 3800 Sq.Ft</span>
+            </div>
+            <a href="property-details.html" class="btn btn-secondary" style="width: 100%; margin-top: 16px;">View Details</a>
+          </div>
+        </article>
+
+
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section container">
+      <div class="about-split">
+        <div class="about-img fade-up">
+          <img src="images/about-1.png" alt="Luxury Interior Living Room">
+        </div>
+        <div class="about-content fade-up stagger-1">
+          <h2 class="heading-section">Elevating Hyderabad's Real Estate Landscape.</h2>
+          <p class="text-lead" style="margin-top:24px;">At My Home, we go beyond transactions. We guide you towards architectural masterpieces that reflect your ambition and comfort. With over a decade of trust, we ensure every brick is laid with transparency.</p>
+          
+          <div class="stats-tray">
+            <div class="stat-item">
+              <h4>500+</h4>
+              <p>Listings</p>
+            </div>
+            <div class="stat-item">
+              <h4>2000+</h4>
+              <p>Families</p>
+            </div>
+            <div class="stat-item">
+              <h4>25+</h4>
+              <p>Locales</p>
+            </div>
+          </div>
+          
+          <a href="about.html" class="btn btn-primary" style="margin-top: 40px;">Read Our Story</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Neighbourhood Spotlight -->
+    <section class="section container">
+      <h2 class="heading-section">Neighbourhood Spotlight</h2>
+      <p class="text-lead">Explore the most sought-after localities in Hyderabad.</p>
+      
+      <div class="neighborhood-grid">
+        <div class="hood-card fade-up">
+          <img src="images/hero-2.png" alt="Gachibowli">
+          <div class="hood-overlay">
+            <h3>Gachibowli</h3>
+            <p style="font-size:13px;">The IT Hub & Premium Living</p>
+          </div>
+        </div>
+        <div class="hood-card fade-up stagger-1">
+          <img src="images/about-1.png" alt="Jubilee Hills">
+          <div class="hood-overlay">
+            <h3>Jubilee Hills</h3>
+            <p style="font-size:13px;">Luxury Estates & Quiet Streets</p>
+          </div>
+        </div>
+        <div class="hood-card fade-up stagger-2">
+          <img src="images/hero-1.png" alt="Financial District">
+          <div class="hood-overlay">
+            <h3>Financial District</h3>
+            <p style="font-size:13px;">High-rises & Modern Amenities</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="container">
+      <div class="cta-banner fade-up">
+        <h2 class="heading-section">Ready to find your dream address?</h2>
+        <div class="cta-buttons">
+          <a href="tel:+919393220207" class="btn btn-primary"><i class="fa-solid fa-phone" style="margin-right:8px;"></i> +91 93932 20207</a>
+          <a href="https://wa.me/919393220207" target="_blank" class="btn btn-accent" style="background:var(--wa-green);"><i class="fa-brands fa-whatsapp" style="margin-right:8px;"></i> WhatsApp Us</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="logo" style="color:#fff; margin-bottom:16px;">My Home</div>
+          <p style="color:rgba(255,255,255,0.7); font-size:14px;">Your dream address in Hyderabad starts here. Luxury real estate solutions tailored to your lifestyle.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Properties</h4>
+          <ul>
+            <li><a href="#">Apartments in Gachibowli</a></li>
+            <li><a href="#">Villas in Jubilee Hills</a></li>
+            <li><a href="#">Commercial Spaces</a></li>
+            <li><a href="#">New Launches</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms & Conditions</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="tel:+919393220207"><i class="fa-solid fa-phone"></i> +91 93932 20207</a></li>
+            <li><a href="mailto:ganeshbochkarkolu@gmail.com"><i class="fa-solid fa-envelope"></i> Email Us</a></li>
+            <li><a href="#"><i class="fa-solid fa-location-dot"></i> Hyderabad, Telangana</a></li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <div>&copy; 2026 My Home Real Estate. All rights reserved. RERA Compliant.</div>
+        <div>Designed for Excellence.</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Actions -->
+  <div class="floating-actions">
+    <a href="tel:+919393220207" class="btn-float btn-call" aria-label="Call Us"><i class="fa-solid fa-phone"></i></a>
+    <a href="https://wa.me/919393220207" target="_blank" class="btn-float btn-wa" aria-label="WhatsApp Us"><i class="fa-brands fa-whatsapp" style="font-size:32px;"></i></a>
+  </div>
+
+  <!-- Mobile Sticky Bar -->
+  <div class="mobile-sticky-bar">
+    <a href="tel:+919393220207" class="mobile-sticky-action"><i class="fa-solid fa-phone"></i> Call</a>
+    <a href="https://wa.me/919393220207" target="_blank" class="mobile-sticky-action" style="color:var(--wa-green);"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+    <a href="#" class="mobile-sticky-action"><i class="fa-solid fa-magnifying-glass"></i> Search</a>
+  </div>
+
+  <script src="js/main.js"></script>
+  <script src="js/security.js"></script>
+</body>
+</html>

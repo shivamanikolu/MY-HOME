@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | My Home Real Estate</title>
+  <!-- SEO & Security Headers -->
+  <link rel="canonical" href="https://www.myhome.in/contact.html">
+  <meta http-equiv="X-Frame-Options" content="DENY">
+  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://fonts.gstatic.com https://cdnjs.cloudflare.com; img-src 'self' data: https:;">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar scrolled">
+    <div class="container navbar-container">
+      <div class="logo">My Home</div>
+      <ul class="nav-links">
+        <li><a href="index.html">Properties</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-cta"><a href="tel:+919393220207" class="btn btn-primary btn-pill">Book a Visit</a></div>
+    </div>
+  </nav>
+
+  <main style="padding-top:140px; padding-bottom:96px;" class="container fade-up">
+    <h1 class="heading-hero" style="font-size:56px; text-align:center; margin-bottom:64px;">Let's Connect</h1>
+    
+    <div style="display:grid; grid-template-columns: 1fr 1fr; gap:64px;">
+      <!-- Contact Info -->
+      <div style="background:#F8F9FB; padding:48px; border-radius:24px;">
+        <h3 style="margin-bottom:24px; font-family:var(--font-heading); font-size:32px;">Reach Out</h3>
+        
+        <div style="display:flex; margin-bottom:24px; font-size:16px;">
+          <div style="width:40px; color:var(--hyd-gold);"><i class="fa-solid fa-phone"></i></div>
+          <div>+91 93932 20207</div>
+        </div>
+        
+        <div style="display:flex; margin-bottom:24px; font-size:16px;">
+          <div style="width:40px; color:var(--hyd-gold);"><i class="fa-solid fa-envelope"></i></div>
+          <div>ganeshbochkarkolu@gmail.com</div>
+        </div>
+        
+        <div style="display:flex; font-size:16px;">
+          <div style="width:40px; color:var(--hyd-gold);"><i class="fa-solid fa-location-dot"></i></div>
+          <div>Hyderabad, Telangana, India<br><span style="font-size:13px; color:var(--slate-grey);">Open Mon-Sat: 10AM - 7PM</span></div>
+        </div>
+      </div>
+
+      <!-- Form -->
+      <div>
+        <form id="contactForm" style="display:flex; flex-direction:column; gap:16px;">
+          <!-- Honeypot -->
+          <input type="text" name="hp_website_validator" style="display:none;">
+          
+          <input type="text" placeholder="Full Name" style="padding:16px; border-radius:8px; border:1px solid #E5E7EB; width:100%; font-family:inherit;" required>
+          <input type="tel" placeholder="Phone Number" style="padding:16px; border-radius:8px; border:1px solid #E5E7EB; width:100%; font-family:inherit;" required>
+          <input type="email" placeholder="Email Address" style="padding:16px; border-radius:8px; border:1px solid #E5E7EB; width:100%; font-family:inherit;">
+          <textarea placeholder="How can we help you?" rows="5" style="padding:16px; border-radius:8px; border:1px solid #E5E7EB; width:100%; font-family:inherit;" required></textarea>
+          
+          <button type="submit" class="btn btn-primary" style="padding:16px; font-size:16px;">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </main>
+  
+  <script src="js/main.js"></script>
+  <script src="js/security.js"></script>
+</body>
+</html>

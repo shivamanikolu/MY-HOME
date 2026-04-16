@@ -1,0 +1,110 @@
+/* 
+  My Home - Responsive Styles
+*/
+
+/* Mobile Sticky Bar */
+.mobile-sticky-bar {
+  display: none;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 64px;
+  background-color: #fff;
+  box-shadow: 0 -4px 20px rgba(0,0,0,0.1);
+  z-index: 101;
+  align-items: center;
+  justify-content: space-around;
+  padding: 0 16px;
+}
+
+.mobile-sticky-action {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--midnight-ink);
+  gap: 4px;
+}
+
+.mobile-sticky-action i {
+  font-size: 20px;
+}
+
+@media (max-width: 1024px) {
+  .heading-hero {
+    font-size: 64px;
+  }
+  .heading-section {
+    font-size: 40px;
+  }
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .heading-hero {
+    font-size: 48px;
+  }
+
+  .nav-links, .nav-cta {
+    display: none;
+  }
+
+  .hamburger-menu {
+    display: block;
+    cursor: pointer;
+    font-size: 24px;
+    color: var(--midnight-ink);
+  }
+
+  .section {
+    padding: 64px 0;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    text-align: center;
+    gap: 16px;
+  }
+
+  /* Show Mobile Bar */
+  .mobile-sticky-bar {
+    display: flex;
+  }
+  
+  /* Adjust Floating Buttons */
+  .floating-actions {
+    bottom: 88px; /* Above mobile sticky bar */
+    display: none; /* Hide standard circular buttons on mobile since we have the sticky bar */
+  }
+
+  .hero-search-wrapper {
+    flex-direction: column;
+    height: auto;
+    border-radius: 20px;
+    padding: 16px;
+  }
+  
+  .search-divider {
+    display: none;
+  }
+
+  .btn-search {
+    width: 100%;
+    margin-top: 16px;
+    border-radius: 8px;
+  }
+}
+
+@media (max-width: 375px) {
+  .heading-hero {
+    font-size: 40px;
+  }
+}

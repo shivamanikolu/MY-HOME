@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Skyline Heights | My Home Real Estate</title>
+
+  <!-- SEO & Security Headers -->
+  <link rel="canonical" href="https://www.myhome.in/property-details.html">
+  <meta http-equiv="X-Frame-Options" content="DENY">
+  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://fonts.gstatic.com https://cdnjs.cloudflare.com; img-src 'self' data: https:;">
+  
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+
+  <style>
+    .gallery-hero {
+      margin-top: 72px;
+      height: 600px;
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: 16px;
+      padding: 16px;
+    }
+    .gallery-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 16px;
+    }
+    .gallery-side {
+      display: grid;
+      grid-template-rows: 1fr 1fr;
+      gap: 16px;
+    }
+
+    .detail-layout {
+      display: grid;
+      grid-template-columns: 1fr 340px;
+      gap: 48px;
+      padding: 48px 0;
+    }
+
+    .sticky-form {
+      position: sticky;
+      top: 100px;
+      background: #fff;
+      padding: 32px;
+      border-radius: 16px;
+      box-shadow: 0 8px 30px rgba(0,0,0,0.08);
+      border: 1px solid var(--mist-line);
+    }
+
+    .form-input {
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 16px;
+      border: 1px solid var(--mist-line);
+      border-radius: 8px;
+      font-family: inherit;
+    }
+
+    .overview-icons {
+      display: flex;
+      gap: 32px;
+      padding: 24px 0;
+      border-top: 1px solid var(--mist-line);
+      border-bottom: 1px solid var(--mist-line);
+      margin: 24px 0;
+    }
+
+    .o-icon {
+      text-align: center;
+      color: var(--midnight-ink);
+    }
+    .o-icon i {
+      font-size: 24px;
+      color: var(--hyd-gold);
+      margin-bottom: 8px;
+    }
+    
+    @media (max-width: 1024px) {
+      .detail-layout { grid-template-columns: 1fr; }
+      .gallery-hero { height: 400px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar scrolled">
+    <div class="container navbar-container">
+      <div class="logo">My Home</div>
+      <ul class="nav-links">
+        <li><a href="index.html">Properties</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-cta">
+        <a href="tel:+919393220207" class="btn btn-primary btn-pill">Book a Visit</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Gallery -->
+  <section class="gallery-hero fade-in">
+    <img src="images/hero-1.png" alt="Main View" class="gallery-img">
+    <div class="gallery-side">
+      <img src="images/about-1.png" alt="Interior" class="gallery-img">
+      <img src="images/hero-2.png" alt="Exterior" class="gallery-img">
+    </div>
+  </section>
+
+  <main class="container">
+    <div class="detail-layout">
+      <!-- Info Left -->
+      <div class="fade-up">
+        <div style="display:flex; justify-content:space-between; align-items:center;">
+          <h1 class="heading-section">Skyline Heights Premium Villas</h1>
+          <h2 style="font-size:36px; font-weight:600;">₹ 4.5 Cr</h2>
+        </div>
+        <p class="text-lead" style="margin-top:8px;"><i class="fa-solid fa-location-dot"></i> Jubilee Hills, Hyderabad</p>
+        
+        <div class="overview-icons">
+          <div class="o-icon"><i class="fa-solid fa-bed"></i><div>4 Bedrooms</div></div>
+          <div class="o-icon"><i class="fa-solid fa-bath"></i><div>4 Bathrooms</div></div>
+          <div class="o-icon"><i class="fa-solid fa-vector-square"></i><div>3200 Sq Ft</div></div>
+          <div class="o-icon"><i class="fa-solid fa-car"></i><div>2 Parking</div></div>
+        </div>
+
+        <h3 style="margin-bottom:16px;">Property Description</h3>
+        <p class="text-lead">Experience unparalleled luxury at Skyline Heights. Nestled in the heart of Jubilee Hills, these villas offer contemporary architecture, pure white facades, and breathtaking cityscape views. Each unit features Italian marble flooring, floor-to-ceiling windows, and private terrace gardens perfect for golden hour relaxation.</p>
+        
+        <h3 style="margin-top:32px; margin-bottom:16px;">Amenities</h3>
+        <ul style="display:grid; grid-template-columns: 1fr 1fr; gap:12px; color:var(--slate-grey);">
+          <li><i class="fa-solid fa-check" style="color:var(--hyd-gold);"></i> Swimming Pool</li>
+          <li><i class="fa-solid fa-check" style="color:var(--hyd-gold);"></i> 24/7 Security</li>
+          <li><i class="fa-solid fa-check" style="color:var(--hyd-gold);"></i> Clubhouse</li>
+          <li><i class="fa-solid fa-check" style="color:var(--hyd-gold);"></i> Private Garden</li>
+        </ul>
+
+        <!-- EMI Calculator -->
+        <div class="emi-calculator fade-up">
+          <h3 style="margin-bottom:24px;">EMI Calculator</h3>
+          <div class="emi-calc-grid">
+            <div>
+              <div class="emi-input-group">
+                <label>Loan Amount (₹)</label>
+                <input type="number" id="loanAmount" value="35000000">
+              </div>
+              <div class="emi-input-group">
+                <label>Interest Rate (% P.A.)</label>
+                <input type="number" id="interestRate" step="0.1" value="8.5">
+              </div>
+              <div class="emi-input-group">
+                <label>Loan Tenure (Years)</label>
+                <input type="range" id="loanTenureSlider" min="5" max="30" value="20">
+                <div style="text-align:right; font-size:12px; margin-top:4px; font-weight:600;"><span id="loanTenureVal">20</span> Years</div>
+              </div>
+            </div>
+            <div class="emi-result-box">
+              <div style="font-size:14px; text-transform:uppercase; letter-spacing:1px; color:#aaa;">Your Monthly EMI will be</div>
+              <div class="emi-amount" id="emiResult">₹ 3,03,878</div>
+              <a href="#enquiryForm" class="btn btn-primary btn-pill" style="margin-top:16px;">Get Loan Assistance</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sticky Sidebar -->
+      <aside class="fade-up stagger-1">
+        <div class="sticky-form">
+          <h3 style="margin-bottom:24px;">Interested in this property?</h3>
+          <form id="enquiryForm">
+            <!-- Honeypot -->
+            <input type="text" name="hp_website_validator" style="display:none;">
+            
+            <input type="text" class="form-input" placeholder="Your Name" required>
+            <input type="tel" class="form-input" placeholder="Phone Number" required>
+            <input type="email" class="form-input" placeholder="Email Address">
+            <textarea class="form-input" placeholder="Message" rows="3"></textarea>
+            
+            <div style="font-size:13px; color:var(--slate-grey); margin-bottom:12px;">Agent Phone: <span class="masked-phone" data-phone="+91 93932 20207" style="cursor:pointer; color:var(--midnight-ink); font-weight:600; text-decoration:underline;">+91 93932 20*** (Click to Reveal)</span></div>
+
+            <button type="submit" class="btn btn-primary" style="width:100%; margin-bottom:12px;">Enquire Now</button>
+            <div style="text-align:center; font-size:12px; color:var(--slate-grey); margin-bottom:16px;">Or</div>
+            <a href="https://wa.me/919393220207" class="btn" style="width:100%; background:var(--wa-green); color:#fff;"><i class="fa-brands fa-whatsapp" style="margin-right:8px;"></i> Chat on WhatsApp</a>
+          </form>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <script src="js/main.js"></script>
+  <script src="js/security.js"></script>
+</body>
+</html>
